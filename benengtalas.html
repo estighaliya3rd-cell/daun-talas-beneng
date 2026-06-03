@@ -1,0 +1,765 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Beneng Leaf | Premium Dried Beneng Taro Leaf Exporter</title>
+
+<meta name="description" content="Premium Dried Beneng Taro Leaf from Pandeglang, Indonesia. Export quality natural herbal leaf for global markets.">
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+<style>
+
+:root{
+    --green-dark:#1B5E20;
+    --green:#4CAF50;
+    --gold:#D4AF37;
+    --cream:#F8F5EC;
+    --dark:#263238;
+    --white:#ffffff;
+}
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    background:#fff;
+    color:#333;
+}
+
+.container{
+    width:90%;
+    max-width:1200px;
+    margin:auto;
+}
+
+section{
+    padding:90px 0;
+}
+
+/* NAVBAR */
+
+header{
+    position:fixed;
+    top:0;
+    left:0;
+    width:100%;
+    z-index:1000;
+    background:white;
+    box-shadow:0 2px 10px rgba(0,0,0,.08);
+}
+
+.navbar{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:18px 0;
+}
+
+.logo{
+    font-size:28px;
+    font-weight:800;
+    color:var(--green-dark);
+}
+
+.logo span{
+    color:var(--gold);
+}
+
+.nav-links{
+    display:flex;
+    gap:25px;
+}
+
+.nav-links a{
+    text-decoration:none;
+    color:var(--dark);
+    font-weight:500;
+}
+
+.btn{
+    background:var(--gold);
+    color:white;
+    padding:12px 24px;
+    border-radius:30px;
+    text-decoration:none;
+    font-weight:600;
+}
+
+/* HERO */
+
+.hero{
+    min-height:100vh;
+    display:flex;
+    align-items:center;
+    background:
+    linear-gradient(rgba(0,0,0,.55),
+    rgba(0,0,0,.55)),
+    url('images/hero.png');
+    background-size:cover;
+    background-position:center;
+    color:white;
+}
+
+.hero-content{
+    max-width:700px;
+}
+
+.hero h1{
+    font-size:65px;
+    line-height:1.1;
+    margin-bottom:20px;
+}
+
+.hero p{
+    font-size:20px;
+    margin-bottom:30px;
+}
+
+.hero-buttons{
+    display:flex;
+    gap:15px;
+}
+
+.btn-outline{
+    border:2px solid white;
+    padding:12px 24px;
+    border-radius:30px;
+    text-decoration:none;
+    color:white;
+}
+
+/* SECTION TITLE */
+
+.section-title{
+    text-align:center;
+    margin-bottom:50px;
+}
+
+.section-title h2{
+    color:var(--green-dark);
+    font-size:40px;
+}
+
+.section-title p{
+    color:#777;
+}
+
+/* ABOUT */
+
+.about-grid{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:50px;
+    align-items:center;
+}
+
+.about-img{
+    height:450px;
+    background:url('images/kebun-beneng.jpg');
+    background-size:cover;
+    border-radius:20px;
+}
+
+.about-text h3{
+    color:var(--green-dark);
+    margin-bottom:15px;
+}
+
+/* FEATURES */
+
+.features{
+    background:var(--cream);
+}
+
+.feature-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:25px;
+}
+
+.card{
+    background:white;
+    padding:30px;
+    border-radius:15px;
+    text-align:center;
+    transition:.3s;
+}
+
+.card:hover{
+    transform:translateY(-10px);
+}
+
+.card h3{
+    color:var(--green-dark);
+}
+
+/* PRODUCTS */
+
+.product-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
+    gap:30px;
+}
+
+.product-card{
+    border-radius:15px;
+    overflow:hidden;
+    box-shadow:0 5px 15px rgba(0,0,0,.1);
+}
+
+.product-img{
+    height:250px;
+    background:#ddd;
+}
+
+.product-card:nth-child(1) .product-img{
+background:url('images/daun-kering.jpg');
+background-size:cover;
+}
+
+.product-card:nth-child(2) .product-img{
+background:url('images/produk-rajang.jpg');
+background-size:cover;
+}
+
+.product-card:nth-child(3) .product-img{
+background:url('images/bubuk-talas.jpg');
+background-size:cover;
+}
+
+.product-content{
+    padding:25px;
+}
+
+
+/* STATS */
+
+.stats{
+    background:var(--green-dark);
+    color:white;
+}
+
+.stats-grid{
+    display:grid;
+    grid-template-columns:repeat(4,1fr);
+    text-align:center;
+}
+
+.stats h2{
+    font-size:50px;
+}
+
+/* MARKETS */
+
+.market-grid{
+    display:grid;
+    grid-template-columns:repeat(4,1fr);
+    gap:20px;
+}
+
+.market{
+    background:var(--cream);
+    padding:25px;
+    text-align:center;
+    border-radius:15px;
+}
+
+/* CONTACT */
+
+.contact{
+    background:var(--cream);
+}
+
+.contact-grid{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:40px;
+}
+
+form input,
+form textarea{
+    width:100%;
+    padding:15px;
+    margin-bottom:15px;
+    border:1px solid #ddd;
+    border-radius:10px;
+}
+
+form button{
+    background:var(--green-dark);
+    color:white;
+    border:none;
+    padding:15px 30px;
+    border-radius:10px;
+    cursor:pointer;
+}
+
+/* FOOTER */
+
+footer{
+    background:var(--dark);
+    color:white;
+    text-align:center;
+    padding:30px;
+}
+
+/* WA BUTTON */
+
+.whatsapp{
+    position:fixed;
+    bottom:20px;
+    right:20px;
+    background:#25D366;
+    color:white;
+    padding:15px 20px;
+    border-radius:50px;
+    text-decoration:none;
+    font-weight:600;
+}
+
+/* RESPONSIVE */
+.price-box{
+    margin-top:20px;
+    padding:20px;
+    background:#F8F5EC;
+    border-left:5px solid #D4AF37;
+    border-radius:10px;
+}
+
+.price-box h4{
+    color:#1B5E20;
+    margin-bottom:5px;
+}
+
+.price-box p{
+    margin-bottom:15px;
+    font-weight:600;
+    color:#263238;
+}
+@media(max-width:900px){
+
+.hero h1{
+font-size:40px;
+}
+
+.about-grid,
+.contact-grid,
+.stats-grid,
+.market-grid{
+grid-template-columns:1fr;
+}
+
+.nav-links{
+display:none;
+}
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+<div class="container navbar">
+
+<div class="logo">
+BENENG <span>LEAF</span>
+</div>
+
+<div class="nav-links">
+<a href="#">Home</a>
+<a href="#">About</a>
+<a href="#">Products</a>
+<a href="#">Gallery</a>
+<a href="#">Export Market</a>
+<a href="#">Contact</a>
+</div>
+
+<a href="#contact" class="btn">Request Quote</a>
+
+</div>
+</header>
+
+<section class="hero">
+
+<div class="container">
+
+<div class="hero-content">
+
+<h1>
+Born Only in Pandeglang,
+Loved by the World
+</h1>
+
+<p>
+Premium Dried Beneng Taro Leaf from Indonesia.
+A sustainable heritage product crafted for global markets.
+</p>
+
+<div class="hero-buttons">
+
+<a href="#" class="btn">
+Explore Product
+</a>
+
+<a href="#" class="btn-outline">
+Learn More
+</a>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<section>
+
+<div class="container">
+
+<div class="section-title">
+<h2>About Beneng Leaf</h2>
+<p>Authentic heritage product from Pandeglang, Banten.</p>
+</div>
+
+<div class="about-grid">
+
+<div class="about-img"></div>
+
+<div class="about-text">
+
+<h3>CV Petani Putra Gunung Karang</h3>
+
+<p>
+Beneng Leaf is a premium dried taro leaf product originating from Pandeglang, Banten, Indonesia.
+Produced naturally and sustainably, it offers a unique identity rooted in local heritage and export potential.
+</p>
+
+<br>
+
+<p>
+Address:
+Jl. Cilaja RT 02/04 No.28,
+Cilaja, Majasari,
+Pandeglang, Banten 42211.
+</p>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<section class="features">
+
+<div class="container">
+
+<div class="section-title">
+<h2>Why Choose Us</h2>
+</div>
+
+<div class="feature-grid">
+
+<div class="card">
+<h3>100% Natural</h3>
+<p>Free from harmful chemicals.</p>
+</div>
+
+<div class="card">
+<h3>Unique Origin</h3>
+<p>Only from Pandeglang.</p>
+</div>
+
+<div class="card">
+<h3>Export Ready</h3>
+<p>Prepared for international markets.</p>
+</div>
+
+<div class="card">
+<h3>Sustainable Farming</h3>
+<p>Supporting local farmers.</p>
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<section>
+
+<div class="container">
+
+<div class="section-title">
+<h2>Our Products</h2>
+</div>
+
+<div class="product-grid">
+
+<div class="product-card">
+
+<div class="product-img"></div>
+
+<div class="product-content">
+
+<h3>Herbal Cigarettes</h3>
+
+<p>
+Premium dried Beneng taro leaf originating from
+Pandeglang, Banten, Indonesia.
+</p>
+
+<div class="price-box">
+
+<h4>Export Price</h4>
+<p>USD 4.00 – USD 6.00 / Kg</p>
+
+<h4>Domestic Price</h4>
+<p>Rp64.000 – Rp96.000 / Kg</p>
+
+<h4>MOQ</h4>
+<p>1,000 Pcs</p>
+
+</div>
+
+
+</a>
+
+</div>
+
+</div>
+
+<div class="product-card">
+
+<div class="product-img"></div>
+
+<div class="product-content">
+
+<h3>Cut Leaf Grade A</h3>
+
+<p>
+Premium cut dried Beneng taro leaf processed for
+herbal industries, food processing applications,
+and international export markets.
+</p>
+
+<div class="price-box">
+
+<h4>Export Price</h4>
+<p>USD 3.00 – USD 5.00 / Kg</p>
+
+<h4>Domestic Price</h4>
+<p>Rp48.000 – Rp80.000 / Kg</p>
+
+<h4>MOQ</h4>
+<p>1,000 Kg</p>
+
+</div>
+
+
+</a>
+
+</div>
+
+</div>
+
+<div class="product-card">
+
+<div class="product-img"></div>
+
+<div class="product-content">
+
+<h3>Beneng Leaf Powder</h3>
+
+<p>
+Premium powdered Beneng taro leaf processed from
+selected dried leaves. Suitable for herbal products,
+food ingredients, cosmetics, research, and industrial applications.
+</p>
+
+<div class="price-box">
+
+<h4>Export Price</h4>
+<p>USD 6.00 – USD 8.00 / Kg</p>
+
+<h4>Domestic Price</h4>
+<p>Rp96.000 – Rp128.000 / Kg</p>
+
+<h4>MOQ</h4>
+<p>1,000 Kg</p>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+<p style="font-size:18px;color:darkgray;">
+Prices may vary based on quantity, packaging specifications,
+and destination country.
+</p>
+</div>
+
+</section>
+
+<section class="stats">
+
+<div class="container">
+
+<div class="stats-grid">
+
+<div>
+<h2>100+</h2>
+<p>Partner Farmers</p>
+</div>
+
+<div>
+<h2>4+</h2>
+<p>Export Markets</p>
+</div>
+
+<div>
+<h2>100%</h2>
+<p>Natural Product</p>
+</div>
+
+<div>
+<h2>1</h2>
+<p>Exclusive Origin</p>
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<section>
+
+<div class="container">
+
+<div class="section-title">
+<h2>Export Markets</h2>
+</div>
+
+<div class="market-grid">
+
+<div class="market">
+<h3>Malaysia</h3>
+</div>
+
+<div class="market">
+<h3>Singapore</h3>
+</div>
+
+<div class="market">
+<h3>UAE</h3>
+</div>
+
+<div class="market">
+<h3>Netherlands</h3>
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<section class="contact" id="contact">
+
+<div class="container">
+
+<div class="section-title">
+<h2>Contact Us</h2>
+</div>
+
+<div class="contact-grid">
+
+<div>
+
+<h3>CV Petani Putra Gunung Karang</h3>
+
+<br>
+
+<p>
+Jl. Cilaja RT 02/04 No.28<br>
+Cilaja, Majasari<br>
+Pandeglang, Banten 42211
+</p>
+
+<br>
+
+<p>
+WhatsApp:
+0852-1969-0518
+</p>
+
+</div>
+
+<form>
+
+<input type="text" placeholder="Full Name">
+
+<input type="email" placeholder="Email">
+
+<input type="text" placeholder="Country">
+
+<textarea rows="5" placeholder="Your Message"></textarea>
+
+<button type="submit">
+Send Inquiry
+</button>
+
+</form>
+
+</div>
+
+</div>
+
+</section>
+
+<footer>
+
+<p>
+© 2026 BENENG LEAF |
+CV Petani Putra Gunung Karang
+</p>
+
+</footer>
+
+<a class="whatsapp"
+href="https://wa.me/6285219690518"
+target="_blank">
+WhatsApp
+</a>
+
+<script>
+
+document.querySelector("form").addEventListener("submit",function(e){
+
+e.preventDefault();
+
+alert("Thank you. Your inquiry has been submitted.");
+
+});
+
+</script>
+
+</body>
+</html>
